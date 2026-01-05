@@ -1,0 +1,8 @@
+{
+  "name": "EduSphere AI - Modern LMS",
+  "description": "A comprehensive Learning Management System featuring AI-powered tutoring, course management, and progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
